@@ -119,23 +119,18 @@ Data-Analyst-Portfolio/
 
 ---
 
-# 📷 Screenshots
-
-## Home
-
-Add a screenshot here.
-
----
-
 ## Bank Loan Dashboard
-
-Add a screenshot here.
+![alt text](<Bank Loan Report Power BI - Summary.png>)
+![alt text](<Bank Loan Report Power BI - Overview.png>)
+![alt text](<Bank Loan Report Power BI - Details.png>)
+![alt text](<Bank Loan Report Excel - Summary.png>)
+![alt text](<Bank Loan Report Excel - Overview.png>)
 
 ---
 
 ## Blinkit Dashboard
-
-Add a screenshot here.
+![alt text](<Blinkit PowerBI Dashboard-Screen Shot Image.png>)
+![alt text](<Blinkit Excel Dashboard-Screen Shot Image.png>)
 
 ---
 
@@ -148,10 +143,10 @@ Add a screenshot here.
 📱 +91 9346080800
 
 💼 LinkedIn:
-(Add your LinkedIn URL)
+(https://www.linkedin.com/in/mahendra-gundapaneni)
 
 💻 GitHub:
-(Add your GitHub URL)
+(https://github.com/Mahendra627)
 
 ---
 
