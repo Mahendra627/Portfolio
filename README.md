@@ -6,11 +6,7 @@ A modern and responsive **Data Analyst Portfolio Website** showcasing my skills,
 
 ## 🌐 Live Demo
 
-> Add your GitHub Pages link here after deployment.
-
-Example:
-
-https://mahendragundapaneni.github.io/Data-Analyst-Portfolio/
+https://mahendra627.github.io/Portfolio/
 
 ---
 
